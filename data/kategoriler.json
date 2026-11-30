@@ -5,7 +5,7 @@
   "aciklama": "Gümrük mevzuatı, tarife, rejimler, yetkilendirilmiş yükümlü, serbest bölge, kaçakçılık",
   "renk": "#c2410c",
   "vurgulu": true,
-  "toplam": 2
+  "toplam": 5
  },
  {
   "kod": "dis-ticaret",
@@ -29,7 +29,7 @@
   "aciklama": "Merkez Bankası, döviz kurları, bankacılık, sermaye piyasası, sigorta",
   "renk": "#15803d",
   "vurgulu": false,
-  "toplam": 40
+  "toplam": 41
  },
  {
   "kod": "enerji",
@@ -61,7 +61,7 @@
   "aciklama": "Üniversiteler, Millî Eğitim, yükseköğretim",
   "renk": "#2563eb",
   "vurgulu": false,
-  "toplam": 51
+  "toplam": 52
  },
  {
   "kod": "ihale",
@@ -69,7 +69,7 @@
   "aciklama": "Kamu ihaleleri, artırma ve eksiltme ilanları",
   "renk": "#0f766e",
   "vurgulu": false,
-  "toplam": 31
+  "toplam": 32
  },
  {
   "kod": "calisma",
@@ -125,6 +125,6 @@
   "aciklama": "Anayasa Mahkemesi, Yargıtay, Danıştay ve diğer yargı kararları",
   "renk": "#475569",
   "vurgulu": false,
-  "toplam": 34
+  "toplam": 42
  }
 ]
