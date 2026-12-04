@@ -1,8 +1,627 @@
 {
- "baslangic": "2026-09-05",
- "bitis": "2026-12-03",
- "madde_sayisi": 428,
+ "baslangic": "2026-09-06",
+ "bitis": "2026-12-04",
+ "madde_sayisi": 465,
  "maddeler": [
+  {
+   "id": "20261204-1",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "ATAMA KARARLARI",
+   "tur_kisa": "Atama Kararı",
+   "baslik": "Hâkimler ve Savcılar Kuruluna Ait Atama Kararları",
+   "kurum": "Hâkimler ve Savcılar Kurulu",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-1.pdf",
+   "bicim": "pdf",
+   "sira": 1,
+   "kategoriler": [
+    "kamu-personeli"
+   ]
+  },
+  {
+   "id": "20261204-2",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "HÂKİMLER VE SAVCILAR KURULU KARARLARI",
+   "tur_kisa": "Karar",
+   "baslik": "Hâkimler ve Savcılar Kurulu Genel Kurulunun 02/12/2026 Tarihli ve 1715 Sayılı Kararı",
+   "kurum": "Hâkimler ve Savcılar Kurulu",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-2.pdf",
+   "bicim": "pdf",
+   "sira": 2,
+   "kategoriler": []
+  },
+  {
+   "id": "20261204-3",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "HÂKİMLER VE SAVCILAR KURULU KARARLARI",
+   "tur_kisa": "Karar",
+   "baslik": "Hâkimler ve Savcılar Kurulu Genel Kurulunun 02/12/2026 Tarihli ve 1716 Sayılı Kararı",
+   "kurum": "Hâkimler ve Savcılar Kurulu",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-3.pdf",
+   "bicim": "pdf",
+   "sira": 3,
+   "kategoriler": []
+  },
+  {
+   "id": "20261204-4",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "YÖNETMELİKLER",
+   "tur_kisa": "Yönetmelik",
+   "baslik": "Hayvanların Nakilleri Sırasında Refahı ve Korunması Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "kurum": "Tarım ve Orman Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-4.htm",
+   "bicim": "htm",
+   "sira": 4,
+   "kategoriler": [
+    "tarim-gida"
+   ]
+  },
+  {
+   "id": "20261204-5",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "YÖNETMELİKLER",
+   "tur_kisa": "Yönetmelik",
+   "baslik": "Sonradan Kontrol ve Riskli İşlemlerin Kontrolü Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "kurum": "Ticaret Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-5.htm",
+   "bicim": "htm",
+   "sira": 5,
+   "kategoriler": []
+  },
+  {
+   "id": "20261204-6",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "YÖNETMELİKLER",
+   "tur_kisa": "Yönetmelik",
+   "baslik": "Toplu Konut İdaresi Başkanlığı Sosyal Konutların Süreli Tahsisi ve Yönetimi Hakkında Yönetmelik",
+   "kurum": "Toplu Konut İdaresi Başkanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-6.htm",
+   "bicim": "htm",
+   "sira": 6,
+   "kategoriler": []
+  },
+  {
+   "id": "20261204-7",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "YÖNETMELİKLER",
+   "tur_kisa": "Yönetmelik",
+   "baslik": "Orman Kanununun 18 inci Maddesinin Uygulanması Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "kurum": "Orman Genel Müdürlüğü",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-7.htm",
+   "bicim": "htm",
+   "sira": 7,
+   "kategoriler": [
+    "tarim-gida"
+   ]
+  },
+  {
+   "id": "20261204-8",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "KURUL KARARLARI",
+   "tur_kisa": "Karar",
+   "baslik": "Enerji Piyasası Düzenleme Kurulunun 03/12/2026 Tarihli ve 15089, 15090, 15091, 15092 ve 15093 Sayılı Kararları",
+   "kurum": "Enerji Piyasası Düzenleme Kurulu",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-8.pdf",
+   "bicim": "pdf",
+   "sira": 8,
+   "kategoriler": [
+    "enerji"
+   ]
+  },
+  {
+   "id": "20261204-9",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/42 (Siyasi Parti Mali Denetimi), K: 2026/84 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-9.pdf",
+   "bicim": "pdf",
+   "sira": 9,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-10",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/55 (Siyasi Parti Mali Denetimi), K: 2026/85 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-10.pdf",
+   "bicim": "pdf",
+   "sira": 10,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-11",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/51 (Siyasi Parti Mali Denetimi), K: 2026/86 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-11.pdf",
+   "bicim": "pdf",
+   "sira": 11,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-12",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/67 (Siyasi Parti Mali Denetimi), K: 2026/87 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-12.pdf",
+   "bicim": "pdf",
+   "sira": 12,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-13",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/6 (Siyasi Parti Mali Denetimi), K: 2026/88 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-13.pdf",
+   "bicim": "pdf",
+   "sira": 13,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-14",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/8 (Siyasi Parti Mali Denetimi), K: 2026/89 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-14.pdf",
+   "bicim": "pdf",
+   "sira": 14,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-15",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/13 (Siyasi Parti Mali Denetimi), K: 2026/90 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-15.pdf",
+   "bicim": "pdf",
+   "sira": 15,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-16",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/15 (Siyasi Parti Mali Denetimi), K: 2026/91 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-16.pdf",
+   "bicim": "pdf",
+   "sira": 16,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-17",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/18 (Siyasi Parti Mali Denetimi), K: 2026/92 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-17.pdf",
+   "bicim": "pdf",
+   "sira": 17,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-18",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/36 (Siyasi Parti Mali Denetimi), K: 2026/93 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-18.pdf",
+   "bicim": "pdf",
+   "sira": 18,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-19",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/40 (Siyasi Parti Mali Denetimi), K: 2026/94 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-19.pdf",
+   "bicim": "pdf",
+   "sira": 19,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-20",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/48 (Siyasi Parti Mali Denetimi), K: 2026/95 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-20.pdf",
+   "bicim": "pdf",
+   "sira": 20,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-21",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/53 (Siyasi Parti Mali Denetimi), K: 2026/96 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-21.pdf",
+   "bicim": "pdf",
+   "sira": 21,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-22",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/56 (Siyasi Parti Mali Denetimi), K: 2026/97 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-22.pdf",
+   "bicim": "pdf",
+   "sira": 22,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-23",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/57 (Siyasi Parti Mali Denetimi), K: 2026/98 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-23.pdf",
+   "bicim": "pdf",
+   "sira": 23,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-24",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/60 (Siyasi Parti Mali Denetimi), K: 2026/99 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-24.pdf",
+   "bicim": "pdf",
+   "sira": 24,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-25",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/62 (Siyasi Parti Mali Denetimi), K: 2026/100 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-25.pdf",
+   "bicim": "pdf",
+   "sira": 25,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-26",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/63 (Siyasi Parti Mali Denetimi), K: 2026/101 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-26.pdf",
+   "bicim": "pdf",
+   "sira": 26,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-27",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/66 (Siyasi Parti Mali Denetimi), K: 2026/102 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-27.pdf",
+   "bicim": "pdf",
+   "sira": 27,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-28",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/82 (Siyasi Parti Mali Denetimi), K: 2026/103 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-28.pdf",
+   "bicim": "pdf",
+   "sira": 28,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-29",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/90 (Siyasi Parti Mali Denetimi), K: 2026/104 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-29.pdf",
+   "bicim": "pdf",
+   "sira": 29,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-30",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/103 (Siyasi Parti Mali Denetimi), K: 2026/105 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-30.pdf",
+   "bicim": "pdf",
+   "sira": 30,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-31",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/82 (Siyasi Parti Mali Denetimi), K: 2026/106 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-31.pdf",
+   "bicim": "pdf",
+   "sira": 31,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-32",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/102 (Siyasi Parti Mali Denetimi), K: 2026/107 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-32.pdf",
+   "bicim": "pdf",
+   "sira": 32,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-33",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/35 (Siyasi Parti Mali Denetimi), K: 2026/108 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-33.pdf",
+   "bicim": "pdf",
+   "sira": 33,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261204-34",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2024/38 (Siyasi Parti Mali Denetimi), K: 2026/109 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-34.pdf",
+   "bicim": "pdf",
+   "sira": 34,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "ilan-20261204-3",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "Artırma, Eksiltme ve İhale İlânları",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-3.htm",
+   "bicim": "htm",
+   "sira": 35,
+   "kategoriler": [
+    "ihale"
+   ]
+  },
+  {
+   "id": "ilan-20261204-4",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "Çeşitli İlânlar",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4.htm",
+   "bicim": "htm",
+   "sira": 36,
+   "kategoriler": []
+  },
+  {
+   "id": "ilan-20261204-5",
+   "tarih": "2026-12-04",
+   "sayi": 33450,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "T.C. Merkez Bankasınca Belirlenen Döviz Kurları ve Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
+   "kurum": "Türkiye Cumhuriyet Merkez Bankası",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-5.htm",
+   "bicim": "htm",
+   "sira": 37,
+   "kategoriler": [
+    "finans"
+   ]
+  },
   {
    "id": "20261203-1",
    "tarih": "2026-12-03",
