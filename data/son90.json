@@ -1,8 +1,286 @@
 {
- "baslangic": "2026-09-06",
- "bitis": "2026-12-04",
- "madde_sayisi": 465,
+ "baslangic": "2026-09-07",
+ "bitis": "2026-12-05",
+ "madde_sayisi": 482,
  "maddeler": [
+  {
+   "id": "20261205-1",
+   "tarih": "2026-12-05",
+   "sayi": 33451,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "CUMHURBAŞKANI KARARLARI",
+   "tur_kisa": "Karar",
+   "baslik": "İçişleri Bakanlığı (Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı) Tarafından, 30/5/1985 Tarihli ve 3212 Sayılı Kanun Kapsamında 2027 Yılında Anlaşma Akdedilmeksizin Verilebilecek Mal veya Hizmetlerin Parasal Limiti ile Cinsinin Belirlenmesine İlişkin Karar (Karar Sayısı: 12087)",
+   "kurum": "Cumhurbaşkanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-1.pdf",
+   "bicim": "pdf",
+   "sira": 1,
+   "kategoriler": []
+  },
+  {
+   "id": "20261205-2",
+   "tarih": "2026-12-05",
+   "sayi": 33451,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "CUMHURBAŞKANI KARARLARI",
+   "tur_kisa": "Karar",
+   "baslik": "Çukurova Teknoloji Geliştirme Bölgesinin Sınır ve Koordinatlarının Değiştirilmesi Hakkında Karar (Karar Sayısı: 12088)",
+   "kurum": "Cumhurbaşkanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-2.pdf",
+   "bicim": "pdf",
+   "sira": 2,
+   "kategoriler": [
+    "sanayi-yatirim"
+   ]
+  },
+  {
+   "id": "20261205-3",
+   "tarih": "2026-12-05",
+   "sayi": 33451,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "CUMHURBAŞKANI KARARLARI",
+   "tur_kisa": "Karar",
+   "baslik": "Halkalı-Ispartakule-Çerkezköy Yüksek Standartlı Demiryolu Projesinin Km:41+120-60+435 Arasındaki Kesiminde Gerçekleştirilen Güzergâh Revizyonu Nedeniyle Bazı Taşınmazların Ulaştırma ve Altyapı Bakanlığı (Altyapı Yatırımları Genel Müdürlüğü) Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12089)",
+   "kurum": "Cumhurbaşkanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-3.pdf",
+   "bicim": "pdf",
+   "sira": 3,
+   "kategoriler": [
+    "ulastirma",
+    "sanayi-yatirim"
+   ]
+  },
+  {
+   "id": "20261205-4",
+   "tarih": "2026-12-05",
+   "sayi": 33451,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "CUMHURBAŞKANI KARARLARI",
+   "tur_kisa": "Karar",
+   "baslik": "Aksaray-Ulukışla-Yenice Kesimi 2. Kısım (Km: 20+400.00-55+001.00) Yüksek Standartlı Demiryolu Hattı Projesinin Belirlenen İş Programına ve Taahhüt Edilen Sürelere Uygun Şekilde Tamamlanması Amacıyla Bazı Taşınmazların Ulaştırma ve Altyapı Bakanlığı (Altyapı Yatırımları Genel Müdürlüğü) Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12090)",
+   "kurum": "Cumhurbaşkanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-4.pdf",
+   "bicim": "pdf",
+   "sira": 4,
+   "kategoriler": [
+    "ulastirma",
+    "sanayi-yatirim"
+   ]
+  },
+  {
+   "id": "20261205-5",
+   "tarih": "2026-12-05",
+   "sayi": 33451,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "CUMHURBAŞKANI KARARLARI",
+   "tur_kisa": "Karar",
+   "baslik": "Bayburt-Gümüşhane Havalimanı Üstyapı Tesisleri ve Müteferrik İşler İnşaatı İşi Kapsamında, Havalimanı girişinin D052 Bayburt-Erzincan Devlet Yolu Üzerinden Sağlanabilmesi İçin Devlet Yolu ile Havalimanı Yerleşkesi Arasında Bağlantı Yolu Yapılması Amacıyla Bazı Taşınmazların Ulaştırma ve Altyapı Bakanlığı (Altyapı Yatırımları Genel Müdürlüğü) Tarafından Acele Kamulaştırılması Hakkında Karar (Karar Sayısı: 12091)",
+   "kurum": "Cumhurbaşkanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-5.pdf",
+   "bicim": "pdf",
+   "sira": 5,
+   "kategoriler": [
+    "ulastirma",
+    "sanayi-yatirim"
+   ]
+  },
+  {
+   "id": "20261205-6",
+   "tarih": "2026-12-05",
+   "sayi": 33451,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "CUMHURBAŞKANI KARARLARI",
+   "tur_kisa": "Karar",
+   "baslik": "Türkiye Bilimler Akademisi Tarafından Tertiplenecek Uluslararası Organizasyonlar ve Toplantılardan Cumhurbaşkanı Tarafından Belirlenenlerin Yürütülmesine Yönelik 4734 Sayılı Kamu İhale Kanununun 3 üncü Maddesinin (z) Bendi Kapsamında Yapılacak Alımlara İlişkin Usul ve Esaslar (Karar Sayısı: 12092)",
+   "kurum": "Cumhurbaşkanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-6.pdf",
+   "bicim": "pdf",
+   "sira": 6,
+   "kategoriler": [
+    "ihale"
+   ]
+  },
+  {
+   "id": "20261205-7",
+   "tarih": "2026-12-05",
+   "sayi": 33451,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "YÖNETMELİKLER",
+   "tur_kisa": "Yönetmelik",
+   "baslik": "Cumhurbaşkanlığı Raportörlüğü Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-7.pdf",
+   "bicim": "pdf",
+   "sira": 7,
+   "kategoriler": []
+  },
+  {
+   "id": "20261205-8",
+   "tarih": "2026-12-05",
+   "sayi": 33451,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "YÖNETMELİKLER",
+   "tur_kisa": "Yönetmelik",
+   "baslik": "Tek Kullanımlık Plastiklere İlişkin Yönetmelik",
+   "kurum": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-8.htm",
+   "bicim": "htm",
+   "sira": 8,
+   "kategoriler": []
+  },
+  {
+   "id": "20261205-9",
+   "tarih": "2026-12-05",
+   "sayi": 33451,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "YÖNETMELİKLER",
+   "tur_kisa": "Yönetmelik",
+   "baslik": "Emniyet Hizmetleri Sınıfı Mensupları Kıyafet Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "kurum": "İçişleri Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-9.htm",
+   "bicim": "htm",
+   "sira": 9,
+   "kategoriler": []
+  },
+  {
+   "id": "20261205-10",
+   "tarih": "2026-12-05",
+   "sayi": 33451,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "YÖNETMELİKLER",
+   "tur_kisa": "Yönetmelik",
+   "baslik": "Elektrik Piyasası Dengeleme ve Uzlaştırma Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "kurum": "Enerji Piyasası Düzenleme Kurumu",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-10.htm",
+   "bicim": "htm",
+   "sira": 10,
+   "kategoriler": [
+    "enerji"
+   ]
+  },
+  {
+   "id": "20261205-11",
+   "tarih": "2026-12-05",
+   "sayi": 33451,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "İşkolu Tespit Kararları (No: 2026/70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-11.pdf",
+   "bicim": "pdf",
+   "sira": 11,
+   "kategoriler": []
+  },
+  {
+   "id": "20261205-12",
+   "tarih": "2026-12-05",
+   "sayi": 33451,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "KURUL KARARLARI",
+   "tur_kisa": "Karar",
+   "baslik": "Enerji Piyasası Düzenleme Kurulunun 19/11/2026 Tarihli ve 15046, 15048-1 ve 15048-2 Sayılı Kararları",
+   "kurum": "Enerji Piyasası Düzenleme Kurulu",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-12.pdf",
+   "bicim": "pdf",
+   "sira": 12,
+   "kategoriler": [
+    "enerji"
+   ]
+  },
+  {
+   "id": "20261205-13",
+   "tarih": "2026-12-05",
+   "sayi": 33451,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "YARGITAY KARARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Yargıtay 9. Hukuk Dairesine Ait Karar",
+   "kurum": "Yargıtay",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-13.pdf",
+   "bicim": "pdf",
+   "sira": 13,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "ilan-20261205-2",
+   "tarih": "2026-12-05",
+   "sayi": 33451,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "Yargı İlânları",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-2.htm",
+   "bicim": "htm",
+   "sira": 14,
+   "kategoriler": []
+  },
+  {
+   "id": "ilan-20261205-3",
+   "tarih": "2026-12-05",
+   "sayi": 33451,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "Artırma, Eksiltme ve İhale İlânları",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-3.htm",
+   "bicim": "htm",
+   "sira": 15,
+   "kategoriler": [
+    "ihale"
+   ]
+  },
+  {
+   "id": "ilan-20261205-4",
+   "tarih": "2026-12-05",
+   "sayi": 33451,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "Çeşitli İlânlar",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-4.htm",
+   "bicim": "htm",
+   "sira": 16,
+   "kategoriler": []
+  },
+  {
+   "id": "ilan-20261205-5",
+   "tarih": "2026-12-05",
+   "sayi": 33451,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "T.C. Merkez Bankasınca Belirlenen Döviz Kurları ve Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
+   "kurum": "Türkiye Cumhuriyet Merkez Bankası",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261205-5.htm",
+   "bicim": "htm",
+   "sira": 17,
+   "kategoriler": [
+    "finans"
+   ]
+  },
   {
    "id": "20261204-1",
    "tarih": "2026-12-04",

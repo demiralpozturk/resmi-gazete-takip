@@ -5,9 +5,17 @@
 <link>https://demiralpozturk.github.io/resmi-gazete-takip/</link>
 <description>Anayasa Mahkemesi, Yargıtay, Danıştay ve diğer yargı kararları</description>
 <language>tr</language>
-<lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0300</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0300</lastBuildDate>
 <atom:link href="https://demiralpozturk.github.io/resmi-gazete-takip/feeds/yargi.xml" rel="self" type="application/rss+xml"/>
 <generator>resmi-gazete-takip</generator>
+<item>
+<title>Yargıtay 9. Hukuk Dairesine Ait Karar</title>
+<link>https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-13.pdf</link>
+<guid isPermaLink="false">rg-20261205-13</guid>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0300</pubDate>
+<description>Yargı Kararı · Yargıtay · Sayı 33451 · Kategoriler: Yargı Kararları</description>
+<category>Yargı Kararları</category>
+</item>
 <item>
 <title>Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2023/42 (Siyasi Parti Mali Denetimi), K: 2026/84 Sayılı Kararı</title>
 <link>https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-9.pdf</link>
@@ -798,14 +806,6 @@
 <guid isPermaLink="false">rg-20261106-7</guid>
 <pubDate>Fri, 06 Nov 2026 00:00:00 +0300</pubDate>
 <description>Yargı Kararı · Anayasa Mahkemesi · Sayı 33422 · Kategoriler: Yargı Kararları</description>
-<category>Yargı Kararları</category>
-</item>
-<item>
-<title>Anayasa Mahkemesinin 21/4/2026 Tarihli ve 2022/92607 Başvuru Numaralı Kararı</title>
-<link>https://www.resmigazete.gov.tr/eskiler/2026/11/20261104-3.pdf</link>
-<guid isPermaLink="false">rg-20261104-3</guid>
-<pubDate>Wed, 04 Nov 2026 00:00:00 +0300</pubDate>
-<description>Yargı Kararı · Anayasa Mahkemesi · Sayı 33420 · Kategoriler: Yargı Kararları</description>
 <category>Yargı Kararları</category>
 </item>
 </channel>
