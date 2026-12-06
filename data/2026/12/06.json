@@ -1,0 +1,97 @@
+{
+ "tarih": "2026-12-06",
+ "sayilar": [
+  {
+   "sayi": 33452,
+   "mukerrer": 0,
+   "baslik": "06 Aralık 2026 Tarihli ve 33452 Sayılı Resmî Gazete",
+   "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261206.pdf",
+   "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-06",
+   "madde_sayisi": 5
+  }
+ ],
+ "madde_sayisi": 5,
+ "maddeler": [
+  {
+   "id": "20261206-1",
+   "tarih": "2026-12-06",
+   "sayi": 33452,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "YÖNETMELİKLER",
+   "tur_kisa": "Yönetmelik",
+   "baslik": "Dışişleri Bakanlığı Stratejik Araştırmalar Merkezi Başkanlığı Çalışma Usul ve Esasları Hakkında Yönetmelik",
+   "kurum": "Dışişleri Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261206-1.htm",
+   "bicim": "htm",
+   "sira": 1,
+   "kategoriler": []
+  },
+  {
+   "id": "20261206-2",
+   "tarih": "2026-12-06",
+   "sayi": 33452,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "YÖNETMELİKLER",
+   "tur_kisa": "Yönetmelik",
+   "baslik": "Osmaniye Korkut Ata Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği",
+   "kurum": "Osmaniye Korkut Ata Üniversitesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261206-2.htm",
+   "bicim": "htm",
+   "sira": 2,
+   "kategoriler": [
+    "egitim"
+   ]
+  },
+  {
+   "id": "ilan-20261206-3",
+   "tarih": "2026-12-06",
+   "sayi": 33452,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "Artırma, Eksiltme ve İhale İlânları",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261206-3.htm",
+   "bicim": "htm",
+   "sira": 3,
+   "kategoriler": [
+    "ihale"
+   ]
+  },
+  {
+   "id": "ilan-20261206-4",
+   "tarih": "2026-12-06",
+   "sayi": 33452,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "Çeşitli İlânlar",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261206-4.htm",
+   "bicim": "htm",
+   "sira": 4,
+   "kategoriler": []
+  },
+  {
+   "id": "ilan-20261206-5",
+   "tarih": "2026-12-06",
+   "sayi": 33452,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261206-5.htm",
+   "bicim": "htm",
+   "sira": 5,
+   "kategoriler": [
+    "finans"
+   ]
+  }
+ ]
+}
