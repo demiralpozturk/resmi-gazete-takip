@@ -29,7 +29,7 @@
   "aciklama": "Merkez Bankası, döviz kurları, bankacılık, sermaye piyasası, sigorta",
   "renk": "#15803d",
   "vurgulu": false,
-  "toplam": 47
+  "toplam": 48
  },
  {
   "kod": "enerji",
@@ -61,7 +61,7 @@
   "aciklama": "Üniversiteler, Millî Eğitim, yükseköğretim",
   "renk": "#2563eb",
   "vurgulu": false,
-  "toplam": 56
+  "toplam": 58
  },
  {
   "kod": "ihale",
@@ -69,7 +69,7 @@
   "aciklama": "Kamu ihaleleri, artırma ve eksiltme ilanları",
   "renk": "#0f766e",
   "vurgulu": false,
-  "toplam": 39
+  "toplam": 40
  },
  {
   "kod": "calisma",
