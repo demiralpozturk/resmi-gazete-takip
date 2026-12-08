@@ -1,8 +1,106 @@
 {
- "baslangic": "2026-09-09",
- "bitis": "2026-12-07",
- "madde_sayisi": 493,
+ "baslangic": "2026-09-10",
+ "bitis": "2026-12-08",
+ "madde_sayisi": 499,
  "maddeler": [
+  {
+   "id": "20261208-1",
+   "tarih": "2026-12-08",
+   "sayi": 33454,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "YÖNETMELİKLER",
+   "tur_kisa": "Yönetmelik",
+   "baslik": "Eskişehir Osmangazi Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "kurum": "Eskişehir Osmangazi Üniversitesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208-1.htm",
+   "bicim": "htm",
+   "sira": 1,
+   "kategoriler": [
+    "egitim"
+   ]
+  },
+  {
+   "id": "20261208-2",
+   "tarih": "2026-12-08",
+   "sayi": 33454,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "YÖNETMELİKLER",
+   "tur_kisa": "Yönetmelik",
+   "baslik": "İstanbul Beykent Üniversitesi Ana Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "kurum": "İstanbul Beykent Üniversitesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261208-2.htm",
+   "bicim": "htm",
+   "sira": 2,
+   "kategoriler": [
+    "egitim"
+   ]
+  },
+  {
+   "id": "ilan-20261208-2",
+   "tarih": "2026-12-08",
+   "sayi": 33454,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "Yargı İlânı",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-2.htm",
+   "bicim": "htm",
+   "sira": 3,
+   "kategoriler": []
+  },
+  {
+   "id": "ilan-20261208-3",
+   "tarih": "2026-12-08",
+   "sayi": 33454,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "Artırma, Eksiltme ve İhale İlânları",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-3.htm",
+   "bicim": "htm",
+   "sira": 4,
+   "kategoriler": [
+    "ihale"
+   ]
+  },
+  {
+   "id": "ilan-20261208-4",
+   "tarih": "2026-12-08",
+   "sayi": 33454,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "Çeşitli İlânlar",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-4.htm",
+   "bicim": "htm",
+   "sira": 5,
+   "kategoriler": []
+  },
+  {
+   "id": "ilan-20261208-5",
+   "tarih": "2026-12-08",
+   "sayi": 33454,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "T.C. Merkez Bankasınca Belirlenen Döviz Kurları ve Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
+   "kurum": "Türkiye Cumhuriyet Merkez Bankası",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261208-5.htm",
+   "bicim": "htm",
+   "sira": 6,
+   "kategoriler": [
+    "finans"
+   ]
+  },
   {
    "id": "20261207-1",
    "tarih": "2026-12-07",
