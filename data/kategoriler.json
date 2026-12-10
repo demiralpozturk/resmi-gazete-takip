@@ -5,7 +5,7 @@
   "aciklama": "Gümrük mevzuatı, tarife, rejimler, yetkilendirilmiş yükümlü, serbest bölge, kaçakçılık",
   "renk": "#c2410c",
   "vurgulu": true,
-  "toplam": 5
+  "toplam": 6
  },
  {
   "kod": "dis-ticaret",
@@ -21,7 +21,7 @@
   "aciklama": "Vergi, harç, tahsilat ve Gelir İdaresi düzenlemeleri",
   "renk": "#7c3aed",
   "vurgulu": false,
-  "toplam": 7
+  "toplam": 8
  },
  {
   "kod": "finans",
@@ -29,7 +29,7 @@
   "aciklama": "Merkez Bankası, döviz kurları, bankacılık, sermaye piyasası, sigorta",
   "renk": "#15803d",
   "vurgulu": false,
-  "toplam": 50
+  "toplam": 53
  },
  {
   "kod": "enerji",
@@ -37,7 +37,7 @@
   "aciklama": "Elektrik, doğal gaz, petrol, yenilenebilir enerji, madencilik",
   "renk": "#ca8a04",
   "vurgulu": false,
-  "toplam": 40
+  "toplam": 41
  },
  {
   "kod": "saglik",
@@ -53,7 +53,7 @@
   "aciklama": "Tarım, gıda, hayvancılık, bitki sağlığı, su ürünleri, orman",
   "renk": "#65a30d",
   "vurgulu": false,
-  "toplam": 15
+  "toplam": 17
  },
  {
   "kod": "egitim",
@@ -69,7 +69,7 @@
   "aciklama": "Kamu ihaleleri, artırma ve eksiltme ilanları",
   "renk": "#0f766e",
   "vurgulu": false,
-  "toplam": 42
+  "toplam": 43
  },
  {
   "kod": "calisma",
