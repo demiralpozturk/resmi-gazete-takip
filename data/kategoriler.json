@@ -13,7 +13,7 @@
   "aciklama": "Dış ticaret, ithalat ve ihracat rejimleri, damping, korunma önlemleri, ihracat destekleri",
   "renk": "#0e7490",
   "vurgulu": true,
-  "toplam": 4
+  "toplam": 6
  },
  {
   "kod": "vergi",
@@ -29,7 +29,7 @@
   "aciklama": "Merkez Bankası, döviz kurları, bankacılık, sermaye piyasası, sigorta",
   "renk": "#15803d",
   "vurgulu": false,
-  "toplam": 53
+  "toplam": 55
  },
  {
   "kod": "enerji",
@@ -37,7 +37,7 @@
   "aciklama": "Elektrik, doğal gaz, petrol, yenilenebilir enerji, madencilik",
   "renk": "#ca8a04",
   "vurgulu": false,
-  "toplam": 41
+  "toplam": 42
  },
  {
   "kod": "saglik",
@@ -45,7 +45,7 @@
   "aciklama": "Sağlık hizmetleri, ilaç, tıbbi cihaz, kozmetik",
   "renk": "#db2777",
   "vurgulu": false,
-  "toplam": 8
+  "toplam": 9
  },
  {
   "kod": "tarim-gida",
@@ -53,7 +53,7 @@
   "aciklama": "Tarım, gıda, hayvancılık, bitki sağlığı, su ürünleri, orman",
   "renk": "#65a30d",
   "vurgulu": false,
-  "toplam": 17
+  "toplam": 18
  },
  {
   "kod": "egitim",
@@ -61,7 +61,7 @@
   "aciklama": "Üniversiteler, Millî Eğitim, yükseköğretim",
   "renk": "#2563eb",
   "vurgulu": false,
-  "toplam": 62
+  "toplam": 63
  },
  {
   "kod": "ihale",
@@ -69,7 +69,7 @@
   "aciklama": "Kamu ihaleleri, artırma ve eksiltme ilanları",
   "renk": "#0f766e",
   "vurgulu": false,
-  "toplam": 43
+  "toplam": 44
  },
  {
   "kod": "calisma",
@@ -85,7 +85,7 @@
   "aciklama": "Karayolu, denizcilik, havacılık, demiryolu, taşımacılık",
   "renk": "#0369a1",
   "vurgulu": false,
-  "toplam": 8
+  "toplam": 10
  },
  {
   "kod": "imar",
@@ -93,7 +93,7 @@
   "aciklama": "İmar, yapı, kamulaştırma, kentsel dönüşüm, afet",
   "renk": "#a16207",
   "vurgulu": false,
-  "toplam": 8
+  "toplam": 9
  },
  {
   "kod": "cevre",
@@ -101,7 +101,7 @@
   "aciklama": "Çevre koruma, iklim, atık, emisyon, korunan alanlar, ÇED",
   "renk": "#059669",
   "vurgulu": false,
-  "toplam": 5
+  "toplam": 6
  },
  {
   "kod": "kamu-personeli",
@@ -109,7 +109,7 @@
   "aciklama": "Görevde yükselme, unvan değişikliği, sözleşmeli personel, atamalar",
   "renk": "#4338ca",
   "vurgulu": false,
-  "toplam": 11
+  "toplam": 12
  },
  {
   "kod": "sanayi-yatirim",
