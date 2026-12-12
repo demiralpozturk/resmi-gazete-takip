@@ -1,0 +1,181 @@
+{
+ "tarih": "2026-12-12",
+ "sayilar": [
+  {
+   "sayi": 33458,
+   "mukerrer": 0,
+   "baslik": "12 Aralık 2026 Tarihli ve 33458 Sayılı Resmî Gazete",
+   "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212.pdf",
+   "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-12",
+   "madde_sayisi": 10
+  }
+ ],
+ "madde_sayisi": 10,
+ "maddeler": [
+  {
+   "id": "20261212-1",
+   "tarih": "2026-12-12",
+   "sayi": 33458,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "CUMHURBAŞKANI KARARI",
+   "tur_kisa": "Karar",
+   "baslik": "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumuna Ait Boş Kadrolarda Değişiklik Yapılması Hakkında Karar (Karar: 2026/433)",
+   "kurum": "Cumhurbaşkanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-1.pdf",
+   "bicim": "pdf",
+   "sira": 1,
+   "kategoriler": []
+  },
+  {
+   "id": "20261212-2",
+   "tarih": "2026-12-12",
+   "sayi": 33458,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "GENELGE",
+   "tur_kisa": "Genelge",
+   "baslik": "Eğitim Süreçlerinin Güvenliği ile İlgili 2026/15 Sayılı Cumhurbaşkanlığı Genelgesi",
+   "kurum": "Cumhurbaşkanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-2.pdf",
+   "bicim": "pdf",
+   "sira": 2,
+   "kategoriler": [
+    "egitim"
+   ]
+  },
+  {
+   "id": "20261212-3",
+   "tarih": "2026-12-12",
+   "sayi": 33458,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-3.pdf",
+   "bicim": "pdf",
+   "sira": 3,
+   "kategoriler": [
+    "saglik",
+    "calisma"
+   ]
+  },
+  {
+   "id": "20261212-4",
+   "tarih": "2026-12-12",
+   "sayi": 33458,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Sağlık Hizmetleri Fiyatlandırma Komisyonu Kararı",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-4.pdf",
+   "bicim": "pdf",
+   "sira": 4,
+   "kategoriler": [
+    "saglik"
+   ]
+  },
+  {
+   "id": "20261212-5",
+   "tarih": "2026-12-12",
+   "sayi": 33458,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "KURUL KARARLARI",
+   "tur_kisa": "Karar",
+   "baslik": "Enerji Piyasası Düzenleme Kurulunun 10/12/2026 Tarihli ve 15111, 15114 ve 15115 Sayılı Kararları",
+   "kurum": "Enerji Piyasası Düzenleme Kurulu",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-5.pdf",
+   "bicim": "pdf",
+   "sira": 5,
+   "kategoriler": [
+    "enerji"
+   ]
+  },
+  {
+   "id": "20261212-6",
+   "tarih": "2026-12-12",
+   "sayi": 33458,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "DANIŞTAY KARARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Danıştay Yedinci Dairesine Ait Karar",
+   "kurum": "Danıştay",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-6.pdf",
+   "bicim": "pdf",
+   "sira": 6,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "ilan-20261212-2",
+   "tarih": "2026-12-12",
+   "sayi": 33458,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "Yargı İlânları",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-2.htm",
+   "bicim": "htm",
+   "sira": 7,
+   "kategoriler": []
+  },
+  {
+   "id": "ilan-20261212-3",
+   "tarih": "2026-12-12",
+   "sayi": 33458,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "Artırma, Eksiltme ve İhale İlânları",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-3.htm",
+   "bicim": "htm",
+   "sira": 8,
+   "kategoriler": [
+    "ihale"
+   ]
+  },
+  {
+   "id": "ilan-20261212-4",
+   "tarih": "2026-12-12",
+   "sayi": 33458,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "Çeşitli İlânlar",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4.htm",
+   "bicim": "htm",
+   "sira": 9,
+   "kategoriler": []
+  },
+  {
+   "id": "ilan-20261212-5",
+   "tarih": "2026-12-12",
+   "sayi": 33458,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "T.C. Merkez Bankasınca Belirlenen Döviz Kurları ve Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
+   "kurum": "Türkiye Cumhuriyet Merkez Bankası",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-5.htm",
+   "bicim": "htm",
+   "sira": 10,
+   "kategoriler": [
+    "finans"
+   ]
+  }
+ ]
+}

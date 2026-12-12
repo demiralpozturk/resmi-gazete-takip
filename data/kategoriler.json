@@ -29,7 +29,7 @@
   "aciklama": "Merkez Bankası, döviz kurları, bankacılık, sermaye piyasası, sigorta",
   "renk": "#15803d",
   "vurgulu": false,
-  "toplam": 55
+  "toplam": 56
  },
  {
   "kod": "enerji",
@@ -37,7 +37,7 @@
   "aciklama": "Elektrik, doğal gaz, petrol, yenilenebilir enerji, madencilik",
   "renk": "#ca8a04",
   "vurgulu": false,
-  "toplam": 42
+  "toplam": 43
  },
  {
   "kod": "saglik",
@@ -45,7 +45,7 @@
   "aciklama": "Sağlık hizmetleri, ilaç, tıbbi cihaz, kozmetik",
   "renk": "#db2777",
   "vurgulu": false,
-  "toplam": 9
+  "toplam": 11
  },
  {
   "kod": "tarim-gida",
@@ -61,7 +61,7 @@
   "aciklama": "Üniversiteler, Millî Eğitim, yükseköğretim",
   "renk": "#2563eb",
   "vurgulu": false,
-  "toplam": 63
+  "toplam": 64
  },
  {
   "kod": "ihale",
@@ -69,7 +69,7 @@
   "aciklama": "Kamu ihaleleri, artırma ve eksiltme ilanları",
   "renk": "#0f766e",
   "vurgulu": false,
-  "toplam": 44
+  "toplam": 45
  },
  {
   "kod": "calisma",
@@ -77,7 +77,7 @@
   "aciklama": "İş hukuku, sosyal güvenlik, asgari ücret, istihdam",
   "renk": "#9333ea",
   "vurgulu": false,
-  "toplam": 0
+  "toplam": 1
  },
  {
   "kod": "ulastirma",
@@ -125,6 +125,6 @@
   "aciklama": "Anayasa Mahkemesi, Yargıtay, Danıştay ve diğer yargı kararları",
   "renk": "#475569",
   "vurgulu": false,
-  "toplam": 113
+  "toplam": 114
  }
 ]
