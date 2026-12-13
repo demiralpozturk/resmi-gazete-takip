@@ -21,7 +21,7 @@
   "aciklama": "Vergi, harç, tahsilat ve Gelir İdaresi düzenlemeleri",
   "renk": "#7c3aed",
   "vurgulu": false,
-  "toplam": 8
+  "toplam": 9
  },
  {
   "kod": "finans",
@@ -29,7 +29,7 @@
   "aciklama": "Merkez Bankası, döviz kurları, bankacılık, sermaye piyasası, sigorta",
   "renk": "#15803d",
   "vurgulu": false,
-  "toplam": 56
+  "toplam": 57
  },
  {
   "kod": "enerji",
@@ -61,7 +61,7 @@
   "aciklama": "Üniversiteler, Millî Eğitim, yükseköğretim",
   "renk": "#2563eb",
   "vurgulu": false,
-  "toplam": 64
+  "toplam": 65
  },
  {
   "kod": "ihale",
@@ -69,7 +69,7 @@
   "aciklama": "Kamu ihaleleri, artırma ve eksiltme ilanları",
   "renk": "#0f766e",
   "vurgulu": false,
-  "toplam": 45
+  "toplam": 46
  },
  {
   "kod": "calisma",
