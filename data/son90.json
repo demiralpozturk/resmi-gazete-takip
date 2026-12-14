@@ -1,8 +1,207 @@
 {
- "baslangic": "2026-09-15",
- "bitis": "2026-12-13",
- "madde_sayisi": 559,
+ "baslangic": "2026-09-16",
+ "bitis": "2026-12-14",
+ "madde_sayisi": 571,
  "maddeler": [
+  {
+   "id": "20261214-1",
+   "tarih": "2026-12-14",
+   "sayi": 33460,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "YÖNETMELİKLER",
+   "tur_kisa": "Yönetmelik",
+   "baslik": "Abdullah Gül Üniversitesi Lisans Eğitim Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "kurum": "Abdullah Gül Üniversitesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-1.htm",
+   "bicim": "htm",
+   "sira": 1,
+   "kategoriler": [
+    "egitim"
+   ]
+  },
+  {
+   "id": "20261214-2",
+   "tarih": "2026-12-14",
+   "sayi": 33460,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "YÖNETMELİKLER",
+   "tur_kisa": "Yönetmelik",
+   "baslik": "İstanbul Sabahattin Zaim Üniversitesi Lisans Eğitim ve Öğretim Yönetmeliği",
+   "kurum": "İstanbul Sabahattin Zaim Üniversitesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-2.htm",
+   "bicim": "htm",
+   "sira": 2,
+   "kategoriler": [
+    "egitim"
+   ]
+  },
+  {
+   "id": "20261214-3",
+   "tarih": "2026-12-14",
+   "sayi": 33460,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "YÖNETMELİKLER",
+   "tur_kisa": "Yönetmelik",
+   "baslik": "Nuh Naci Yazgan Üniversitesi Diş Hekimliği Fakültesi Eğitim-Öğretim ve Sınav Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "kurum": "Nuh Naci Yazgan Üniversitesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-3.htm",
+   "bicim": "htm",
+   "sira": 3,
+   "kategoriler": [
+    "saglik",
+    "egitim"
+   ]
+  },
+  {
+   "id": "20261214-4",
+   "tarih": "2026-12-14",
+   "sayi": 33460,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "2026 Yılı Kasım Ayına Ait Dahilde İşleme İzin Belgelerinin (D1) Listesi",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-4.pdf",
+   "bicim": "pdf",
+   "sira": 4,
+   "kategoriler": [
+    "gumruk"
+   ]
+  },
+  {
+   "id": "20261214-5",
+   "tarih": "2026-12-14",
+   "sayi": 33460,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "2026 Yılı Kasım Ayına Ait Yurt İçi Satış ve Teslim Belgelerinin (D3) Listesi",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-5.pdf",
+   "bicim": "pdf",
+   "sira": 5,
+   "kategoriler": []
+  },
+  {
+   "id": "20261214-6",
+   "tarih": "2026-12-14",
+   "sayi": 33460,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "2026 Yılı Kasım Ayına Ait Hariçte İşleme İzin Belgelerinin (H1) Listesi",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-6.pdf",
+   "bicim": "pdf",
+   "sira": 6,
+   "kategoriler": [
+    "gumruk"
+   ]
+  },
+  {
+   "id": "20261214-7",
+   "tarih": "2026-12-14",
+   "sayi": 33460,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "2026 Yılı Kasım Ayına Ait Firma Talebine İstinaden İptal Edilen Dahilde İşleme İzin Belgeleri Listesi",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-7.pdf",
+   "bicim": "pdf",
+   "sira": 7,
+   "kategoriler": [
+    "gumruk"
+   ]
+  },
+  {
+   "id": "20261214-8",
+   "tarih": "2026-12-14",
+   "sayi": 33460,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "2026 Yılı Kasım Ayına Ait Resen İptal Edilen Dahilde İşleme İzin Belgeleri Listesi",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-8.pdf",
+   "bicim": "pdf",
+   "sira": 8,
+   "kategoriler": [
+    "gumruk"
+   ]
+  },
+  {
+   "id": "ilan-20261214-2",
+   "tarih": "2026-12-14",
+   "sayi": 33460,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "Yargı İlânları",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-2.htm",
+   "bicim": "htm",
+   "sira": 9,
+   "kategoriler": []
+  },
+  {
+   "id": "ilan-20261214-3",
+   "tarih": "2026-12-14",
+   "sayi": 33460,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "Artırma, Eksiltme ve İhale İlânları",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-3.htm",
+   "bicim": "htm",
+   "sira": 10,
+   "kategoriler": [
+    "ihale"
+   ]
+  },
+  {
+   "id": "ilan-20261214-4",
+   "tarih": "2026-12-14",
+   "sayi": 33460,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "Çeşitli İlânlar",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4.htm",
+   "bicim": "htm",
+   "sira": 11,
+   "kategoriler": []
+  },
+  {
+   "id": "ilan-20261214-5",
+   "tarih": "2026-12-14",
+   "sayi": 33460,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-5.htm",
+   "bicim": "htm",
+   "sira": 12,
+   "kategoriler": [
+    "finans"
+   ]
+  },
   {
    "id": "20261213-1",
    "tarih": "2026-12-13",
