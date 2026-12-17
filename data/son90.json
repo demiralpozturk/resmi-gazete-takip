@@ -1,8 +1,305 @@
 {
- "baslangic": "2026-09-18",
- "bitis": "2026-12-16",
- "madde_sayisi": 602,
+ "baslangic": "2026-09-19",
+ "bitis": "2026-12-17",
+ "madde_sayisi": 620,
  "maddeler": [
+  {
+   "id": "20261217-1",
+   "tarih": "2026-12-17",
+   "sayi": 33463,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "HÂKİMLER VE SAVCILAR KURULU KARARI",
+   "tur_kisa": "Karar",
+   "baslik": "Hâkimler ve Savcılar Kurulu Genel Kurulunun 16/12/2026 Tarihli ve 1771 Sayılı Kararı",
+   "kurum": "Hâkimler ve Savcılar Kurulu",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-1.pdf",
+   "bicim": "pdf",
+   "sira": 1,
+   "kategoriler": []
+  },
+  {
+   "id": "20261217-2",
+   "tarih": "2026-12-17",
+   "sayi": 33463,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "YÖNETMELİK",
+   "tur_kisa": "Yönetmelik",
+   "baslik": "Türk Silahlı Kuvvetlerinde, Jandarma Genel Komutanlığında ve Sahil Güvenlik Komutanlığında İlk Nasıp İstihkakına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "kurum": "Millî Savunma Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-2.htm",
+   "bicim": "htm",
+   "sira": 2,
+   "kategoriler": []
+  },
+  {
+   "id": "20261217-3",
+   "tarih": "2026-12-17",
+   "sayi": 33463,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Doğal Çiçek Soğanlarının 2027 Yılı İhracat Listesi Hakkında Tebliğ (No: 2026/32)",
+   "kurum": "Tarım ve Orman Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-3.htm",
+   "bicim": "htm",
+   "sira": 3,
+   "kategoriler": [
+    "dis-ticaret",
+    "tarim-gida"
+   ]
+  },
+  {
+   "id": "20261217-4",
+   "tarih": "2026-12-17",
+   "sayi": 33463,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Reeskont ve Avans İşlemlerinde Uygulanacak Faiz Oranlarının Tespiti",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-4.pdf",
+   "bicim": "pdf",
+   "sira": 4,
+   "kategoriler": []
+  },
+  {
+   "id": "20261217-5",
+   "tarih": "2026-12-17",
+   "sayi": 33463,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 26/3/2026 Tarihli ve E: 2024/150, K: 2026/65 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-5.pdf",
+   "bicim": "pdf",
+   "sira": 5,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261217-6",
+   "tarih": "2026-12-17",
+   "sayi": 33463,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2026/22, K: 2026/179 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-6.pdf",
+   "bicim": "pdf",
+   "sira": 6,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261217-7",
+   "tarih": "2026-12-17",
+   "sayi": 33463,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 29/9/2026 Tarihli ve E: 2026/115, K: 2026/215 Sayılı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-7.pdf",
+   "bicim": "pdf",
+   "sira": 7,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261217-8",
+   "tarih": "2026-12-17",
+   "sayi": 33463,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 2/7/2026 Tarihli ve 2024/22450 Başvuru Numaralı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-8.pdf",
+   "bicim": "pdf",
+   "sira": 8,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261217-9",
+   "tarih": "2026-12-17",
+   "sayi": 33463,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 17/9/2026 Tarihli ve 2024/43621 Başvuru Numaralı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-9.pdf",
+   "bicim": "pdf",
+   "sira": 9,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261217-10",
+   "tarih": "2026-12-17",
+   "sayi": 33463,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 17/6/2026 Tarihli ve 2024/59944 Başvuru Numaralı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-10.pdf",
+   "bicim": "pdf",
+   "sira": 10,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261217-11",
+   "tarih": "2026-12-17",
+   "sayi": 33463,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 30/6/2026 Tarihli ve 2021/65313 Başvuru Numaralı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-11.pdf",
+   "bicim": "pdf",
+   "sira": 11,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261217-12",
+   "tarih": "2026-12-17",
+   "sayi": 33463,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 1/7/2026 Tarihli ve 2020/23815 Başvuru Numaralı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-12.pdf",
+   "bicim": "pdf",
+   "sira": 12,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261217-13",
+   "tarih": "2026-12-17",
+   "sayi": 33463,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 21/7/2026 Tarihli ve 2023/7204 Başvuru Numaralı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-13.pdf",
+   "bicim": "pdf",
+   "sira": 13,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "20261217-14",
+   "tarih": "2026-12-17",
+   "sayi": 33463,
+   "mukerrer": 0,
+   "bolum": "YARGI BÖLÜMÜ",
+   "tur": "ANAYASA MAHKEMESİ KARARLARI",
+   "tur_kisa": "Yargı Kararı",
+   "baslik": "Anayasa Mahkemesinin 22/7/2026 Tarihli ve 2022/94960 Başvuru Numaralı Kararı",
+   "kurum": "Anayasa Mahkemesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-14.pdf",
+   "bicim": "pdf",
+   "sira": 14,
+   "kategoriler": [
+    "yargi"
+   ]
+  },
+  {
+   "id": "ilan-20261217-2",
+   "tarih": "2026-12-17",
+   "sayi": 33463,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "Yargı İlânları",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-2.htm",
+   "bicim": "htm",
+   "sira": 15,
+   "kategoriler": []
+  },
+  {
+   "id": "ilan-20261217-3",
+   "tarih": "2026-12-17",
+   "sayi": 33463,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "Artırma, Eksiltme ve İhale İlânları",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-3.htm",
+   "bicim": "htm",
+   "sira": 16,
+   "kategoriler": [
+    "ihale"
+   ]
+  },
+  {
+   "id": "ilan-20261217-4",
+   "tarih": "2026-12-17",
+   "sayi": 33463,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "Çeşitli İlânlar",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4.htm",
+   "bicim": "htm",
+   "sira": 17,
+   "kategoriler": []
+  },
+  {
+   "id": "ilan-20261217-5",
+   "tarih": "2026-12-17",
+   "sayi": 33463,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "T.C. Merkez Bankasınca Belirlenen Döviz Kurları ve Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
+   "kurum": "Türkiye Cumhuriyet Merkez Bankası",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-5.htm",
+   "bicim": "htm",
+   "sira": 18,
+   "kategoriler": [
+    "finans"
+   ]
+  },
   {
    "id": "20261216-1",
    "tarih": "2026-12-16",
