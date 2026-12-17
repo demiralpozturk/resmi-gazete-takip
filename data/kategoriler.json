@@ -21,7 +21,7 @@
   "aciklama": "Vergi, harç, tahsilat ve Gelir İdaresi düzenlemeleri",
   "renk": "#7c3aed",
   "vurgulu": false,
-  "toplam": 12
+  "toplam": 14
  },
  {
   "kod": "finans",
@@ -29,7 +29,7 @@
   "aciklama": "Merkez Bankası, döviz kurları, bankacılık, sermaye piyasası, sigorta",
   "renk": "#15803d",
   "vurgulu": false,
-  "toplam": 70
+  "toplam": 75
  },
  {
   "kod": "enerji",
@@ -37,7 +37,7 @@
   "aciklama": "Elektrik, doğal gaz, petrol, yenilenebilir enerji, madencilik",
   "renk": "#ca8a04",
   "vurgulu": false,
-  "toplam": 43
+  "toplam": 44
  },
  {
   "kod": "saglik",
@@ -53,7 +53,7 @@
   "aciklama": "Tarım, gıda, hayvancılık, bitki sağlığı, su ürünleri, orman",
   "renk": "#65a30d",
   "vurgulu": false,
-  "toplam": 20
+  "toplam": 22
  },
  {
   "kod": "egitim",
@@ -69,7 +69,7 @@
   "aciklama": "Kamu ihaleleri, artırma ve eksiltme ilanları",
   "renk": "#0f766e",
   "vurgulu": false,
-  "toplam": 50
+  "toplam": 51
  },
  {
   "kod": "calisma",
@@ -101,7 +101,7 @@
   "aciklama": "Çevre koruma, iklim, atık, emisyon, korunan alanlar, ÇED",
   "renk": "#059669",
   "vurgulu": false,
-  "toplam": 6
+  "toplam": 7
  },
  {
   "kod": "kamu-personeli",
@@ -125,6 +125,6 @@
   "aciklama": "Anayasa Mahkemesi, Yargıtay, Danıştay ve diğer yargı kararları",
   "renk": "#475569",
   "vurgulu": false,
-  "toplam": 125
+  "toplam": 126
  }
 ]
