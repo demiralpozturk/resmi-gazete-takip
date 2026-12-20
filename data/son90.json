@@ -1,8 +1,106 @@
 {
- "baslangic": "2026-09-21",
- "bitis": "2026-12-19",
- "madde_sayisi": 648,
+ "baslangic": "2026-09-22",
+ "bitis": "2026-12-20",
+ "madde_sayisi": 654,
  "maddeler": [
+  {
+   "id": "20261220-1",
+   "tarih": "2026-12-20",
+   "sayi": 33466,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "YÖNETMELİKLER",
+   "tur_kisa": "Yönetmelik",
+   "baslik": "Hafif Çelik Binaların Tasarım, Hesap ve Yapım Esasları Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
+   "kurum": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261220-1.htm",
+   "bicim": "htm",
+   "sira": 1,
+   "kategoriler": [
+    "imar"
+   ]
+  },
+  {
+   "id": "20261220-2",
+   "tarih": "2026-12-20",
+   "sayi": 33466,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "YÖNETMELİKLER",
+   "tur_kisa": "Yönetmelik",
+   "baslik": "Kahramanmaraş Sütçü İmam Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "kurum": "Kahramanmaraş Sütçü İmam Üniversitesi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261220-2.htm",
+   "bicim": "htm",
+   "sira": 2,
+   "kategoriler": [
+    "egitim"
+   ]
+  },
+  {
+   "id": "ilan-20261220-2",
+   "tarih": "2026-12-20",
+   "sayi": 33466,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "Yargı İlânları",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-2.htm",
+   "bicim": "htm",
+   "sira": 3,
+   "kategoriler": []
+  },
+  {
+   "id": "ilan-20261220-3",
+   "tarih": "2026-12-20",
+   "sayi": 33466,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "Artırma, Eksiltme ve İhale İlânları",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-3.htm",
+   "bicim": "htm",
+   "sira": 4,
+   "kategoriler": [
+    "ihale"
+   ]
+  },
+  {
+   "id": "ilan-20261220-4",
+   "tarih": "2026-12-20",
+   "sayi": 33466,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "Çeşitli İlânlar",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4.htm",
+   "bicim": "htm",
+   "sira": 5,
+   "kategoriler": []
+  },
+  {
+   "id": "ilan-20261220-5",
+   "tarih": "2026-12-20",
+   "sayi": 33466,
+   "mukerrer": 0,
+   "bolum": "İLÂN BÖLÜMÜ",
+   "tur": null,
+   "tur_kisa": "İlan",
+   "baslik": "T.C. Merkez Bankasınca Belirlenen Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-5.htm",
+   "bicim": "htm",
+   "sira": 6,
+   "kategoriler": [
+    "finans"
+   ]
+  },
   {
    "id": "20261219-1",
    "tarih": "2026-12-19",
