@@ -1,129 +1,294 @@
 {
- "tarih": "2026-12-22",
+ "tarih": "2026-12-23",
  "sayilar": [
   {
-   "sayi": 33468,
+   "sayi": 33469,
    "mukerrer": 0,
-   "baslik": "22 Aralık 2026 Tarihli ve 33468 Sayılı Resmî Gazete",
-   "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222.pdf",
-   "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-22",
-   "madde_sayisi": 7
+   "baslik": "23 Aralık 2026 Tarihli ve 33469 Sayılı Resmî Gazete",
+   "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223.pdf",
+   "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-23",
+   "madde_sayisi": 17
   }
  ],
- "madde_sayisi": 7,
+ "madde_sayisi": 17,
  "maddeler": [
   {
-   "id": "20261222-1",
-   "tarih": "2026-12-22",
-   "sayi": 33468,
+   "id": "20261223-13",
+   "tarih": "2026-12-23",
+   "sayi": 33469,
    "mukerrer": 0,
    "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
-   "tur": "YÖNETMELİKLER",
-   "tur_kisa": "Yönetmelik",
-   "baslik": "Ulusal Gıda Referans Laboratuvar Müdürlüğünün Görev Yetki ve Sorumlulukları ile Çalışma Usul ve Esaslarına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-   "kurum": "Tarım ve Orman Bakanlığı",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-1.htm",
-   "bicim": "htm",
+   "tur": "YÜKSEKÖĞRETİM KURULU ÜYELİKLERİNE SEÇME KARARI",
+   "tur_kisa": "Karar",
+   "baslik": "Yükseköğretim Kurulu Üyeliklerine, Prof. Dr. Naci GÜNDOĞAN, Prof. Dr. Burhaneddin SANDIKÇI, Prof. Dr. Erol ARCAKLIOĞLU, Prof. Dr. Arif BİLGİN’in Seçilmesine Dair Karar (Karar: 2026/435)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-13.pdf",
+   "bicim": "pdf",
    "sira": 1,
+   "kategoriler": [
+    "egitim"
+   ]
+  },
+  {
+   "id": "20261223-1",
+   "tarih": "2026-12-23",
+   "sayi": 33469,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "YÖNETMELİK",
+   "tur_kisa": "Yönetmelik",
+   "baslik": "Millî Eğitim Bakanlığı Özel Eğitim Kurumları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik",
+   "kurum": "Millî Eğitim Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-1.htm",
+   "bicim": "htm",
+   "sira": 2,
+   "kategoriler": [
+    "egitim"
+   ]
+  },
+  {
+   "id": "20261223-2",
+   "tarih": "2026-12-23",
+   "sayi": 33469,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "2027 Yılı Tanıklık Ücret Tarifesi",
+   "kurum": "Adalet Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-2.htm",
+   "bicim": "htm",
+   "sira": 3,
+   "kategoriler": []
+  },
+  {
+   "id": "20261223-3",
+   "tarih": "2026-12-23",
+   "sayi": 33469,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Lisanslı Yediemin Depoları Yönetmeliği Ücret Tarifesi",
+   "kurum": "Adalet Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-3.htm",
+   "bicim": "htm",
+   "sira": 4,
+   "kategoriler": []
+  },
+  {
+   "id": "20261223-4",
+   "tarih": "2026-12-23",
+   "sayi": 33469,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Satış Giderleri Tarifesi",
+   "kurum": "Adalet Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-4.htm",
+   "bicim": "htm",
+   "sira": 5,
+   "kategoriler": []
+  },
+  {
+   "id": "20261223-5",
+   "tarih": "2026-12-23",
+   "sayi": 33469,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "2872 Sayılı Çevre Kanunu Uyarınca Verilecek İdari Para Cezalarına İlişkin Tebliğ (2027/1)",
+   "kurum": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-5.htm",
+   "bicim": "htm",
+   "sira": 6,
+   "kategoriler": [
+    "cevre"
+   ]
+  },
+  {
+   "id": "20261223-6",
+   "tarih": "2026-12-23",
+   "sayi": 33469,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "2027 Yılına Ait Genel Yatırım ve Finansman Programının Uygulanmasına İlişkin Usul ve Esasların Belirlenmesine Dair Tebliğ",
+   "kurum": "Hazine ve Maliye Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-6.htm",
+   "bicim": "htm",
+   "sira": 7,
+   "kategoriler": [
+    "sanayi-yatirim"
+   ]
+  },
+  {
+   "id": "20261223-7",
+   "tarih": "2026-12-23",
+   "sayi": 33469,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Tütün Mamulleri ve Alkollü İçkilerin Satışına ve Sunumuna İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 15 inci Maddesinin Uygulanması ile İlgili Tebliğ (No: 2026/33)",
+   "kurum": "Tarım ve Orman Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-7.htm",
+   "bicim": "htm",
+   "sira": 8,
    "kategoriler": [
     "tarim-gida"
    ]
   },
   {
-   "id": "20261222-2",
-   "tarih": "2026-12-22",
-   "sayi": 33468,
+   "id": "20261223-8",
+   "tarih": "2026-12-23",
+   "sayi": 33469,
    "mukerrer": 0,
    "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
-   "tur": "YÖNETMELİKLER",
-   "tur_kisa": "Yönetmelik",
-   "baslik": "Engelli Bireylere Yönelik Sınav Uygulamalarında ve Engelli Kontenjanında Aranacak Sağlık Şartlarına Dair Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik",
-   "kurum": "Yükseköğretim Kurulu Başkanlığı",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-2.htm",
-   "bicim": "htm",
-   "sira": 2,
-   "kategoriler": [
-    "saglik",
-    "egitim"
-   ]
-  },
-  {
-   "id": "20261222-3",
-   "tarih": "2026-12-22",
-   "sayi": 33468,
-   "mukerrer": 0,
-   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
-   "tur": "TEBLİĞ",
+   "tur": "TEBLİĞLER",
    "tur_kisa": "Tebliğ",
-   "baslik": "Beşeri Tıbbi Ürünlerin Fiyatlandırılması Hakkında Tebliğde Değişiklik Yapılmasına Dair Tebliğ",
-   "kurum": "Sağlık Bakanlığı",
-   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261222-3.htm",
+   "baslik": "Alkol ve Alkollü İçki Tesislerinin Haiz Olmaları Gereken Teknik Şartlar, Kurulmaları, İşletilmeleri ve Denetlenmelerine İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 21 inci Maddesinin Uygulanmasına Dair Tebliğ (No: 2026/34)",
+   "kurum": "Tarım ve Orman Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-8.htm",
    "bicim": "htm",
-   "sira": 3,
+   "sira": 9,
    "kategoriler": [
-    "saglik"
+    "tarim-gida"
    ]
   },
   {
-   "id": "ilan-20261222-2",
-   "tarih": "2026-12-22",
-   "sayi": 33468,
+   "id": "20261223-9",
+   "tarih": "2026-12-23",
+   "sayi": 33469,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Alkol ve Alkollü İçkilerin İç ve Dış Ticaretine İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 14 üncü ve Geçici 5 inci Maddelerinin Uygulanmasına Dair Tebliğ (No: 2026/35)",
+   "kurum": "Tarım ve Orman Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-9.htm",
+   "bicim": "htm",
+   "sira": 10,
+   "kategoriler": [
+    "dis-ticaret",
+    "tarim-gida"
+   ]
+  },
+  {
+   "id": "20261223-10",
+   "tarih": "2026-12-23",
+   "sayi": 33469,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Etil Alkol ve Metanolün Üretimi ile İç ve Dış Ticaretine İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 25 inci ve 26 ncı Maddelerinin Uygulanmasına Dair Tebliğ (No: 2026/36)",
+   "kurum": "Tarım ve Orman Bakanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-10.htm",
+   "bicim": "htm",
+   "sira": 11,
+   "kategoriler": [
+    "dis-ticaret",
+    "tarim-gida"
+   ]
+  },
+  {
+   "id": "20261223-11",
+   "tarih": "2026-12-23",
+   "sayi": 33469,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "KURUL KARARLARI",
+   "tur_kisa": "Karar",
+   "baslik": "Enerji Piyasası Düzenleme Kurulunun 17/12/2026 Tarihli ve 15128 Sayılı Kararı",
+   "kurum": "Enerji Piyasası Düzenleme Kurulu",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-11.pdf",
+   "bicim": "pdf",
+   "sira": 12,
+   "kategoriler": [
+    "enerji"
+   ]
+  },
+  {
+   "id": "20261223-12",
+   "tarih": "2026-12-23",
+   "sayi": 33469,
+   "mukerrer": 0,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "KURUL KARARLARI",
+   "tur_kisa": "Karar",
+   "baslik": "Enerji Piyasası Düzenleme Kurulunun 17/12/2026 Tarihli ve 15129 Sayılı Kararı",
+   "kurum": "Enerji Piyasası Düzenleme Kurulu",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-12.pdf",
+   "bicim": "pdf",
+   "sira": 13,
+   "kategoriler": [
+    "enerji"
+   ]
+  },
+  {
+   "id": "ilan-20261223-2",
+   "tarih": "2026-12-23",
+   "sayi": 33469,
    "mukerrer": 0,
    "bolum": "İLÂN BÖLÜMÜ",
    "tur": null,
    "tur_kisa": "İlan",
    "baslik": "Yargı İlânları",
    "kurum": null,
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-2.htm",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-2.htm",
    "bicim": "htm",
-   "sira": 4,
+   "sira": 14,
    "kategoriler": []
   },
   {
-   "id": "ilan-20261222-3",
-   "tarih": "2026-12-22",
-   "sayi": 33468,
+   "id": "ilan-20261223-3",
+   "tarih": "2026-12-23",
+   "sayi": 33469,
    "mukerrer": 0,
    "bolum": "İLÂN BÖLÜMÜ",
    "tur": null,
    "tur_kisa": "İlan",
    "baslik": "Artırma, Eksiltme ve İhale İlânları",
    "kurum": null,
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-3.htm",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-3.htm",
    "bicim": "htm",
-   "sira": 5,
+   "sira": 15,
    "kategoriler": [
     "ihale"
    ]
   },
   {
-   "id": "ilan-20261222-4",
-   "tarih": "2026-12-22",
-   "sayi": 33468,
+   "id": "ilan-20261223-4",
+   "tarih": "2026-12-23",
+   "sayi": 33469,
    "mukerrer": 0,
    "bolum": "İLÂN BÖLÜMÜ",
    "tur": null,
    "tur_kisa": "İlan",
    "baslik": "Çeşitli İlânlar",
    "kurum": null,
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4.htm",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4.htm",
    "bicim": "htm",
-   "sira": 6,
+   "sira": 16,
    "kategoriler": []
   },
   {
-   "id": "ilan-20261222-5",
-   "tarih": "2026-12-22",
-   "sayi": 33468,
+   "id": "ilan-20261223-5",
+   "tarih": "2026-12-23",
+   "sayi": 33469,
    "mukerrer": 0,
    "bolum": "İLÂN BÖLÜMÜ",
    "tur": null,
    "tur_kisa": "İlan",
    "baslik": "T.C. Merkez Bankasınca Belirlenen Döviz Kurları ve Devlet İç Borçlanma Senetlerinin Günlük Değerleri",
    "kurum": "Türkiye Cumhuriyet Merkez Bankası",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-5.htm",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-5.htm",
    "bicim": "htm",
-   "sira": 7,
+   "sira": 17,
    "kategoriler": [
     "finans"
    ]
