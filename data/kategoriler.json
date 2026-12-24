@@ -5,7 +5,7 @@
   "aciklama": "Gümrük mevzuatı, tarife, rejimler, yetkilendirilmiş yükümlü, serbest bölge, kaçakçılık",
   "renk": "#c2410c",
   "vurgulu": true,
-  "toplam": 11
+  "toplam": 12
  },
  {
   "kod": "dis-ticaret",
@@ -13,7 +13,7 @@
   "aciklama": "Dış ticaret, ithalat ve ihracat rejimleri, damping, korunma önlemleri, ihracat destekleri",
   "renk": "#0e7490",
   "vurgulu": true,
-  "toplam": 9
+  "toplam": 10
  },
  {
   "kod": "vergi",
@@ -21,7 +21,7 @@
   "aciklama": "Vergi, harç, tahsilat ve Gelir İdaresi düzenlemeleri",
   "renk": "#7c3aed",
   "vurgulu": false,
-  "toplam": 14
+  "toplam": 15
  },
  {
   "kod": "finans",
@@ -29,7 +29,7 @@
   "aciklama": "Merkez Bankası, döviz kurları, bankacılık, sermaye piyasası, sigorta",
   "renk": "#15803d",
   "vurgulu": false,
-  "toplam": 80
+  "toplam": 84
  },
  {
   "kod": "enerji",
@@ -37,7 +37,7 @@
   "aciklama": "Elektrik, doğal gaz, petrol, yenilenebilir enerji, madencilik",
   "renk": "#ca8a04",
   "vurgulu": false,
-  "toplam": 48
+  "toplam": 50
  },
  {
   "kod": "saglik",
@@ -45,7 +45,7 @@
   "aciklama": "Sağlık hizmetleri, ilaç, tıbbi cihaz, kozmetik",
   "renk": "#db2777",
   "vurgulu": false,
-  "toplam": 14
+  "toplam": 16
  },
  {
   "kod": "tarim-gida",
@@ -69,7 +69,7 @@
   "aciklama": "Kamu ihaleleri, artırma ve eksiltme ilanları",
   "renk": "#0f766e",
   "vurgulu": false,
-  "toplam": 56
+  "toplam": 57
  },
  {
   "kod": "calisma",
@@ -93,7 +93,7 @@
   "aciklama": "İmar, yapı, kamulaştırma, kentsel dönüşüm, afet",
   "renk": "#a16207",
   "vurgulu": false,
-  "toplam": 11
+  "toplam": 13
  },
  {
   "kod": "cevre",
@@ -109,7 +109,7 @@
   "aciklama": "Görevde yükselme, unvan değişikliği, sözleşmeli personel, atamalar",
   "renk": "#4338ca",
   "vurgulu": false,
-  "toplam": 12
+  "toplam": 14
  },
  {
   "kod": "sanayi-yatirim",
@@ -117,7 +117,7 @@
   "aciklama": "Organize sanayi, teşvikler, Ar-Ge, kalkınma ajansları, sınai mülkiyet",
   "renk": "#9f1239",
   "vurgulu": false,
-  "toplam": 11
+  "toplam": 15
  },
  {
   "kod": "yargi",
@@ -125,6 +125,6 @@
   "aciklama": "Anayasa Mahkemesi, Yargıtay, Danıştay ve diğer yargı kararları",
   "renk": "#475569",
   "vurgulu": false,
-  "toplam": 126
+  "toplam": 127
  }
 ]
