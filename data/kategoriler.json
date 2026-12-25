@@ -5,7 +5,7 @@
   "aciklama": "Gümrük mevzuatı, tarife, rejimler, yetkilendirilmiş yükümlü, serbest bölge, kaçakçılık",
   "renk": "#c2410c",
   "vurgulu": true,
-  "toplam": 12
+  "toplam": 14
  },
  {
   "kod": "dis-ticaret",
@@ -13,7 +13,7 @@
   "aciklama": "Dış ticaret, ithalat ve ihracat rejimleri, damping, korunma önlemleri, ihracat destekleri",
   "renk": "#0e7490",
   "vurgulu": true,
-  "toplam": 10
+  "toplam": 11
  },
  {
   "kod": "vergi",
@@ -29,7 +29,7 @@
   "aciklama": "Merkez Bankası, döviz kurları, bankacılık, sermaye piyasası, sigorta",
   "renk": "#15803d",
   "vurgulu": false,
-  "toplam": 84
+  "toplam": 86
  },
  {
   "kod": "enerji",
@@ -37,7 +37,7 @@
   "aciklama": "Elektrik, doğal gaz, petrol, yenilenebilir enerji, madencilik",
   "renk": "#ca8a04",
   "vurgulu": false,
-  "toplam": 50
+  "toplam": 59
  },
  {
   "kod": "saglik",
@@ -61,7 +61,7 @@
   "aciklama": "Üniversiteler, Millî Eğitim, yükseköğretim",
   "renk": "#2563eb",
   "vurgulu": false,
-  "toplam": 75
+  "toplam": 76
  },
  {
   "kod": "ihale",
@@ -69,7 +69,7 @@
   "aciklama": "Kamu ihaleleri, artırma ve eksiltme ilanları",
   "renk": "#0f766e",
   "vurgulu": false,
-  "toplam": 57
+  "toplam": 58
  },
  {
   "kod": "calisma",
@@ -77,7 +77,7 @@
   "aciklama": "İş hukuku, sosyal güvenlik, asgari ücret, istihdam",
   "renk": "#9333ea",
   "vurgulu": false,
-  "toplam": 6
+  "toplam": 8
  },
  {
   "kod": "ulastirma",
@@ -93,7 +93,7 @@
   "aciklama": "İmar, yapı, kamulaştırma, kentsel dönüşüm, afet",
   "renk": "#a16207",
   "vurgulu": false,
-  "toplam": 13
+  "toplam": 15
  },
  {
   "kod": "cevre",
@@ -109,7 +109,7 @@
   "aciklama": "Görevde yükselme, unvan değişikliği, sözleşmeli personel, atamalar",
   "renk": "#4338ca",
   "vurgulu": false,
-  "toplam": 14
+  "toplam": 15
  },
  {
   "kod": "sanayi-yatirim",
@@ -117,7 +117,7 @@
   "aciklama": "Organize sanayi, teşvikler, Ar-Ge, kalkınma ajansları, sınai mülkiyet",
   "renk": "#9f1239",
   "vurgulu": false,
-  "toplam": 15
+  "toplam": 16
  },
  {
   "kod": "yargi",
