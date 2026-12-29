@@ -13,7 +13,7 @@
   "aciklama": "Dış ticaret, ithalat ve ihracat rejimleri, damping, korunma önlemleri, ihracat destekleri",
   "renk": "#0e7490",
   "vurgulu": true,
-  "toplam": 11
+  "toplam": 12
  },
  {
   "kod": "vergi",
@@ -29,7 +29,7 @@
   "aciklama": "Merkez Bankası, döviz kurları, bankacılık, sermaye piyasası, sigorta",
   "renk": "#15803d",
   "vurgulu": false,
-  "toplam": 89
+  "toplam": 90
  },
  {
   "kod": "enerji",
@@ -45,7 +45,7 @@
   "aciklama": "Sağlık hizmetleri, ilaç, tıbbi cihaz, kozmetik",
   "renk": "#db2777",
   "vurgulu": false,
-  "toplam": 16
+  "toplam": 18
  },
  {
   "kod": "tarim-gida",
@@ -69,7 +69,7 @@
   "aciklama": "Kamu ihaleleri, artırma ve eksiltme ilanları",
   "renk": "#0f766e",
   "vurgulu": false,
-  "toplam": 61
+  "toplam": 62
  },
  {
   "kod": "calisma",
@@ -125,6 +125,6 @@
   "aciklama": "Anayasa Mahkemesi, Yargıtay, Danıştay ve diğer yargı kararları",
   "renk": "#475569",
   "vurgulu": false,
-  "toplam": 127
+  "toplam": 128
  }
 ]

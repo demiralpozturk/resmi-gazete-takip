@@ -1,8 +1,27 @@
 {
- "son_tarih": "2026-12-28",
+ "son_tarih": "2026-12-29",
  "ilk_tarih": "2026-10-30",
- "gun_sayisi": 60,
+ "gun_sayisi": 61,
  "gunler": [
+  {
+   "tarih": "2026-12-29",
+   "sayilar": [
+    {
+     "sayi": 33475,
+     "mukerrer": 0,
+     "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229.pdf"
+    }
+   ],
+   "madde_sayisi": 11,
+   "kategoriler": {
+    "dis-ticaret": 1,
+    "finans": 1,
+    "ihale": 1,
+    "saglik": 2,
+    "yargi": 1
+   },
+   "dosya": "data/2026/12/29.json"
+  },
   {
    "tarih": "2026-12-28",
    "sayilar": [
