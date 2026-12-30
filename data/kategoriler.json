@@ -5,7 +5,7 @@
   "aciklama": "Gümrük mevzuatı, tarife, rejimler, yetkilendirilmiş yükümlü, serbest bölge, kaçakçılık",
   "renk": "#c2410c",
   "vurgulu": true,
-  "toplam": 14
+  "toplam": 15
  },
  {
   "kod": "dis-ticaret",
@@ -13,7 +13,7 @@
   "aciklama": "Dış ticaret, ithalat ve ihracat rejimleri, damping, korunma önlemleri, ihracat destekleri",
   "renk": "#0e7490",
   "vurgulu": true,
-  "toplam": 12
+  "toplam": 13
  },
  {
   "kod": "vergi",
@@ -21,7 +21,7 @@
   "aciklama": "Vergi, harç, tahsilat ve Gelir İdaresi düzenlemeleri",
   "renk": "#7c3aed",
   "vurgulu": false,
-  "toplam": 15
+  "toplam": 16
  },
  {
   "kod": "finans",
@@ -29,7 +29,7 @@
   "aciklama": "Merkez Bankası, döviz kurları, bankacılık, sermaye piyasası, sigorta",
   "renk": "#15803d",
   "vurgulu": false,
-  "toplam": 90
+  "toplam": 94
  },
  {
   "kod": "enerji",
@@ -37,7 +37,7 @@
   "aciklama": "Elektrik, doğal gaz, petrol, yenilenebilir enerji, madencilik",
   "renk": "#ca8a04",
   "vurgulu": false,
-  "toplam": 61
+  "toplam": 63
  },
  {
   "kod": "saglik",
@@ -45,7 +45,7 @@
   "aciklama": "Sağlık hizmetleri, ilaç, tıbbi cihaz, kozmetik",
   "renk": "#db2777",
   "vurgulu": false,
-  "toplam": 18
+  "toplam": 19
  },
  {
   "kod": "tarim-gida",
@@ -69,7 +69,7 @@
   "aciklama": "Kamu ihaleleri, artırma ve eksiltme ilanları",
   "renk": "#0f766e",
   "vurgulu": false,
-  "toplam": 62
+  "toplam": 63
  },
  {
   "kod": "calisma",
@@ -85,7 +85,7 @@
   "aciklama": "Karayolu, denizcilik, havacılık, demiryolu, taşımacılık",
   "renk": "#0369a1",
   "vurgulu": false,
-  "toplam": 13
+  "toplam": 15
  },
  {
   "kod": "imar",
@@ -101,7 +101,7 @@
   "aciklama": "Çevre koruma, iklim, atık, emisyon, korunan alanlar, ÇED",
   "renk": "#059669",
   "vurgulu": false,
-  "toplam": 8
+  "toplam": 9
  },
  {
   "kod": "kamu-personeli",
