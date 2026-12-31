@@ -8,9 +8,33 @@
    "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231.pdf",
    "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-31",
    "madde_sayisi": 30
+  },
+  {
+   "sayi": 33477,
+   "mukerrer": 1,
+   "baslik": "31 Aralık 2026 Tarihli ve 33477 Sayılı Resmî Gazete 1. Mükerrer",
+   "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M1.pdf",
+   "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-31&mukerrer=1",
+   "madde_sayisi": 1
+  },
+  {
+   "sayi": 33477,
+   "mukerrer": 2,
+   "baslik": "31 Aralık 2026 Tarihli ve 33477 Sayılı Resmî Gazete 2. Mükerrer",
+   "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M2.pdf",
+   "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-31&mukerrer=2",
+   "madde_sayisi": 1
+  },
+  {
+   "sayi": 33477,
+   "mukerrer": 3,
+   "baslik": "31 Aralık 2026 Tarihli ve 33477 Sayılı Resmî Gazete 3. Mükerrer",
+   "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3.pdf",
+   "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-31&mukerrer=3",
+   "madde_sayisi": 32
   }
  ],
- "madde_sayisi": 30,
+ "madde_sayisi": 64,
  "maddeler": [
   {
    "id": "20261231-1",
@@ -507,6 +531,589 @@
    "sira": 30,
    "kategoriler": [
     "finans"
+   ]
+  },
+  {
+   "id": "20261231M1-1",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 1,
+   "bolum": "YASAMA BÖLÜMÜ",
+   "tur": "KANUN",
+   "tur_kisa": "Kanun",
+   "baslik": "7600 2027 Yılı Merkezi Yönetim Bütçe Kanunu",
+   "kurum": "Türkiye Büyük Millet Meclisi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M1-1.htm",
+   "bicim": "htm",
+   "sira": 1,
+   "kategoriler": []
+  },
+  {
+   "id": "20261231M2-1",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 2,
+   "bolum": "YASAMA BÖLÜMÜ",
+   "tur": "KANUN",
+   "tur_kisa": "Kanun",
+   "baslik": "7601 2025 Yılı Merkezi Yönetim Kesin Hesap Kanunu",
+   "kurum": "Türkiye Büyük Millet Meclisi",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M2-1.htm",
+   "bicim": "htm",
+   "sira": 1,
+   "kategoriler": []
+  },
+  {
+   "id": "20261231M3-1",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "CUMHURBAŞKANI KARARLARI",
+   "tur_kisa": "Karar",
+   "baslik": "İthalat Rejimi Kararında Değişiklik Yapılmasına İlişkin Karar (Karar Sayısı: 12203)",
+   "kurum": "Cumhurbaşkanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-1.pdf",
+   "bicim": "pdf",
+   "sira": 1,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-2",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "CUMHURBAŞKANI KARARLARI",
+   "tur_kisa": "Karar",
+   "baslik": "İthalatta İlave Gümrük Vergisi Uygulanmasına İlişkin Kararda Değişiklik Yapılmasına Dair Karar (Karar Sayısı: 12204)",
+   "kurum": "Cumhurbaşkanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-2.pdf",
+   "bicim": "pdf",
+   "sira": 2,
+   "kategoriler": [
+    "gumruk",
+    "dis-ticaret",
+    "vergi"
+   ]
+  },
+  {
+   "id": "20261231M3-3",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "CUMHURBAŞKANI KARARLARI",
+   "tur_kisa": "Karar",
+   "baslik": "Bazı Sanayi Ürünlerinin İthalatında Tarife Kontenjanı Uygulanması Hakkında Karar (Karar Sayısı: 12205)",
+   "kurum": "Cumhurbaşkanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-3.pdf",
+   "bicim": "pdf",
+   "sira": 3,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-4",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "CUMHURBAŞKANI KARARLARI",
+   "tur_kisa": "Karar",
+   "baslik": "Bazı Sanayi Ürünlerinin İthalatında Tarife Kontenjanı Uygulanması Hakkında Karar (Karar Sayısı: 12206)",
+   "kurum": "Cumhurbaşkanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-4.pdf",
+   "bicim": "pdf",
+   "sira": 4,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-5",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "CUMHURBAŞKANI KARARLARI",
+   "tur_kisa": "Karar",
+   "baslik": "Bazı Sanayi Ürünlerinin İthalatında Tarife Kontenjanı Uygulanması Hakkında Karar (Karar Sayısı: 12207)",
+   "kurum": "Cumhurbaşkanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-5.pdf",
+   "bicim": "pdf",
+   "sira": 5,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-6",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "CUMHURBAŞKANI KARARLARI",
+   "tur_kisa": "Karar",
+   "baslik": "Ukrayna Menşeli Bazı Sanayi Ürünlerinin İthalatında Tarife Kontenjanı Uygulanması Hakkında Karar (Karar Sayısı: 12208)",
+   "kurum": "Cumhurbaşkanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-6.pdf",
+   "bicim": "pdf",
+   "sira": 6,
+   "kategoriler": [
+    "gumruk",
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-7",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "CUMHURBAŞKANI KARARLARI",
+   "tur_kisa": "Karar",
+   "baslik": "Ukrayna Menşeli Bazı Tarım Ürünlerinin İthalatında Tarife Kontenjanı Uygulanması Hakkında Karar (Karar Sayısı: 12209)",
+   "kurum": "Cumhurbaşkanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-7.pdf",
+   "bicim": "pdf",
+   "sira": 7,
+   "kategoriler": [
+    "gumruk",
+    "dis-ticaret",
+    "tarim-gida"
+   ]
+  },
+  {
+   "id": "20261231M3-8",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "CUMHURBAŞKANI KARARLARI",
+   "tur_kisa": "Karar",
+   "baslik": "Bazı Ürünlerin İthalatında Ek Mali Yükümlülük Uygulanmasına Dair Karar (Karar Sayısı: 12210)",
+   "kurum": "Cumhurbaşkanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-8.pdf",
+   "bicim": "pdf",
+   "sira": 8,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-9",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Yurt İçinde Düzenlenen Uluslararası Fuarlara İlişkin Tebliğ (İthalat: 2027/1)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-9.pdf",
+   "bicim": "pdf",
+   "sira": 9,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-10",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Harp Silahları ile Bunların Aksam ve Parçalarının İthaline İlişkin Tebliğ (İthalat: 2027/2)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-10.pdf",
+   "bicim": "pdf",
+   "sira": 10,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-11",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Radyoaktif Maddeler ile Bunların Kullanıldığı Cihazların İthaline İlişkin Tebliğ (İthalat: 2027/3)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-11.pdf",
+   "bicim": "pdf",
+   "sira": 11,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-12",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Yüksek Yoğunluklu Tatlandırıcıların İthaline İlişkin Tebliğ (İthalat: 2027/4)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-12.pdf",
+   "bicim": "pdf",
+   "sira": 12,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-13",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Haritalar ve Harita Bilgisi İçeren Eşyanın İthaline İlişkin Tebliğ (İthalat: 2027/5)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-13.pdf",
+   "bicim": "pdf",
+   "sira": 13,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-14",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Genelleştirilmiş Tercihler Sistemine İlişkin Tebliğ (İthalat: 2027/6)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-14.pdf",
+   "bicim": "pdf",
+   "sira": 14,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-15",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Elektronik Kimlik Bilgisini Haiz Eşyanın İthalatı Hakkında Tebliğ (İthalat: 2027/7)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-15.pdf",
+   "bicim": "pdf",
+   "sira": 15,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-16",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Sivil Hava Taşıtlarının İthaline İlişkin Tebliğ (İthalat: 2027/8)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-16.pdf",
+   "bicim": "pdf",
+   "sira": 16,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-17",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Kullanılmış veya Yenileştirilmiş Eşya İthalatına İlişkin Tebliğ (İthalat: 2027/9)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-17.pdf",
+   "bicim": "pdf",
+   "sira": 17,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-18",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Banknot ve Benzeri Kıymetli Evraka Mahsus Kâğıtların İthaline İlişkin Tebliğ (İthalat: 2027/10)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-18.pdf",
+   "bicim": "pdf",
+   "sira": 18,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-19",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Bazı Patlayıcı Maddeler, Ateşli Silahlar, Bıçaklar ve Benzeri Aletlerin İthaline İlişkin Tebliğ (İthalat: 2027/11)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-19.pdf",
+   "bicim": "pdf",
+   "sira": 19,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-20",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Çift Kullanımlı Malzeme ve Teknolojilere Dair Belgelerin Onaylanmasına İlişkin Tebliğ (İthalat: 202712)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-20.pdf",
+   "bicim": "pdf",
+   "sira": 20,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-21",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "İş Sağlığı ve Güvenliğini Etkileyen Bazı Maddelerin İthaline İlişkin Tebliğ (İthalat: 2027/13)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-21.pdf",
+   "bicim": "pdf",
+   "sira": 21,
+   "kategoriler": [
+    "dis-ticaret",
+    "calisma"
+   ]
+  },
+  {
+   "id": "20261231M3-22",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Mushafların İthaline İlişkin Tebliğ (İthalat: 2027/14)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-22.pdf",
+   "bicim": "pdf",
+   "sira": 22,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-23",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Kamu Kurum ve Kuruluşları Tarafından Yapılacak İthalatta Alınacak İzin Hakkında Tebliğ (İthalat: 2027/15)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-23.pdf",
+   "bicim": "pdf",
+   "sira": 23,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-24",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Gübre İthaline İlişkin Tebliğ (İthalat: 2027/16)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-24.pdf",
+   "bicim": "pdf",
+   "sira": 24,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-25",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Kimyasal Silahlar Sözleşmesi Ekinde Yer Alan Kimyasal Maddelerin İthaline İlişkin Tebliğ (İthalat: 20267/17)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-25.pdf",
+   "bicim": "pdf",
+   "sira": 25,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-26",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Askıya Alma Sistemine İlişkin Tebliğ (İthalat: 2027/18)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-26.pdf",
+   "bicim": "pdf",
+   "sira": 26,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-27",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "İthalat İşlemlerinde Elektronik Başvuru İçin Yetkilendirme Tebliği (İthalat: 2027/19)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-27.pdf",
+   "bicim": "pdf",
+   "sira": 27,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-28",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "İthalatta Kota ve Tarife Kontenjanı İdaresine İlişkin Tebliğ (No: 2027/1)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-28.pdf",
+   "bicim": "pdf",
+   "sira": 28,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-29",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "İthalatta Kota ve Tarife Kontenjanı İdaresine İlişkin Tebliğ (No: 2027/2)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-29.pdf",
+   "bicim": "pdf",
+   "sira": 29,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-30",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "İthalatta Kota ve Tarife Kontenjanı İdaresine İlişkin Tebliğ (No: 2027/3)",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-30.pdf",
+   "bicim": "pdf",
+   "sira": 30,
+   "kategoriler": [
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-31",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Ukrayna Menşeli Bazı Sanayi Ürünlerinin İthalatında Tarife Kontenjanı Uygulanmasına İlişkin Tebliğ",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-31.pdf",
+   "bicim": "pdf",
+   "sira": 31,
+   "kategoriler": [
+    "gumruk",
+    "dis-ticaret"
+   ]
+  },
+  {
+   "id": "20261231M3-32",
+   "tarih": "2026-12-31",
+   "sayi": 33477,
+   "mukerrer": 3,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "TEBLİĞLER",
+   "tur_kisa": "Tebliğ",
+   "baslik": "Ukrayna Menşeli Bazı Tarım Ürünlerinin İthalatında Tarife Kontenjanı Uygulanmasına İlişkin Tebliğ",
+   "kurum": null,
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-32.pdf",
+   "bicim": "pdf",
+   "sira": 32,
+   "kategoriler": [
+    "gumruk",
+    "dis-ticaret",
+    "tarim-gida"
    ]
   }
  ]

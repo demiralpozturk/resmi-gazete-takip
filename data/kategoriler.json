@@ -5,7 +5,7 @@
   "aciklama": "Gümrük mevzuatı, tarife, rejimler, yetkilendirilmiş yükümlü, serbest bölge, kaçakçılık",
   "renk": "#c2410c",
   "vurgulu": true,
-  "toplam": 17
+  "toplam": 22
  },
  {
   "kod": "dis-ticaret",
@@ -13,7 +13,7 @@
   "aciklama": "Dış ticaret, ithalat ve ihracat rejimleri, damping, korunma önlemleri, ihracat destekleri",
   "renk": "#0e7490",
   "vurgulu": true,
-  "toplam": 16
+  "toplam": 48
  },
  {
   "kod": "vergi",
@@ -21,7 +21,7 @@
   "aciklama": "Vergi, harç, tahsilat ve Gelir İdaresi düzenlemeleri",
   "renk": "#7c3aed",
   "vurgulu": false,
-  "toplam": 21
+  "toplam": 22
  },
  {
   "kod": "finans",
@@ -53,7 +53,7 @@
   "aciklama": "Tarım, gıda, hayvancılık, bitki sağlığı, su ürünleri, orman",
   "renk": "#65a30d",
   "vurgulu": false,
-  "toplam": 32
+  "toplam": 34
  },
  {
   "kod": "egitim",
@@ -77,7 +77,7 @@
   "aciklama": "İş hukuku, sosyal güvenlik, asgari ücret, istihdam",
   "renk": "#9333ea",
   "vurgulu": false,
-  "toplam": 11
+  "toplam": 12
  },
  {
   "kod": "ulastirma",
