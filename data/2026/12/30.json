@@ -8,9 +8,17 @@
    "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230.pdf",
    "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-30",
    "madde_sayisi": 22
+  },
+  {
+   "sayi": 33476,
+   "mukerrer": 1,
+   "baslik": "30 Aralık 2026 Tarihli ve 33476 Sayılı Resmî Gazete 1. Mükerrer",
+   "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230M1.pdf",
+   "fihrist": "https://www.resmigazete.gov.tr/fihrist?tarih=2026-12-30&mukerrer=1",
+   "madde_sayisi": 1
   }
  ],
- "madde_sayisi": 22,
+ "madde_sayisi": 23,
  "maddeler": [
   {
    "id": "20261230-16",
@@ -368,6 +376,23 @@
    "sira": 22,
    "kategoriler": [
     "finans"
+   ]
+  },
+  {
+   "id": "20261230M1-1",
+   "tarih": "2026-12-30",
+   "sayi": 33476,
+   "mukerrer": 1,
+   "bolum": "YÜRÜTME VE İDARE BÖLÜMÜ",
+   "tur": "CUMHURBAŞKANI KARARI",
+   "tur_kisa": "Karar",
+   "baslik": "İstatistik Pozisyonlarına Bölünmüş Türk Gümrük Tarife Cetveli (Karar Sayısı: 12174)",
+   "kurum": "Cumhurbaşkanlığı",
+   "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230M1-1.pdf",
+   "bicim": "pdf",
+   "sira": 1,
+   "kategoriler": [
+    "gumruk"
    ]
   }
  ]
