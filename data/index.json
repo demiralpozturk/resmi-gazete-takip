@@ -25,22 +25,40 @@
      "sayi": 33477,
      "mukerrer": 3,
      "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3.pdf"
+    },
+    {
+     "sayi": 33477,
+     "mukerrer": 4,
+     "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M4.pdf"
+    },
+    {
+     "sayi": 33477,
+     "mukerrer": 5,
+     "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M5.pdf"
+    },
+    {
+     "sayi": 33477,
+     "mukerrer": 6,
+     "pdf": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M6.pdf"
     }
    ],
-   "madde_sayisi": 64,
+   "madde_sayisi": 159,
    "kategoriler": {
     "calisma": 3,
-    "dis-ticaret": 35,
-    "enerji": 2,
-    "finans": 1,
+    "cevre": 2,
+    "dis-ticaret": 91,
+    "enerji": 5,
+    "finans": 3,
     "gumruk": 6,
     "ihale": 1,
+    "imar": 1,
     "kamu-personeli": 1,
-    "saglik": 2,
-    "sanayi-yatirim": 5,
-    "tarim-gida": 4,
-    "vergi": 6,
-    "yargi": 1
+    "saglik": 5,
+    "sanayi-yatirim": 6,
+    "tarim-gida": 7,
+    "ulastirma": 2,
+    "vergi": 21,
+    "yargi": 2
    },
    "dosya": "data/2026/12/31.json"
   },
